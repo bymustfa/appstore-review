@@ -1,5 +1,7 @@
 # appstore-review
 
+**English** | [Türkçe](README.tr.md)
+
 [![skills.sh](https://skills.sh/b/bymustfa/appstore-review)](https://skills.sh/bymustfa/appstore-review)
 
 An agent skill that reviews an iOS app before you send it to Apple App Review. It scans the Xcode project for
@@ -52,6 +54,11 @@ references/checklist.md     iOS App Review rules, by guideline
 ```
 
 No scripts, no network calls, no hooks.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report security problems privately as described in
+[SECURITY.md](SECURITY.md).
 
 ## License
 
