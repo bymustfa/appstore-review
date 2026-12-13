@@ -2,7 +2,7 @@
 
 [English](README.md) | **Türkçe**
 
-[![skills.sh](https://skills.sh/b/bymustfa/appstore-review)](https://skills.sh/bymustfa/appstore-review)
+[![skills.sh](https://img.shields.io/badge/skills.sh-bymustfa%2Fappstore--review-000000)](https://skills.sh/bymustfa/appstore-review)
 
 Bir iOS uygulamasını Apple App Review'a göndermeden önce inceleyen bir agent skill'i. Xcode projesini sık görülen ret
 nedenleri için tarar, her bulguyu kodla karşılaştırarak yanlış alarmları eler ve kısa bir rapor verir:
