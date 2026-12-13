@@ -58,7 +58,7 @@ Script yok, ağ çağrısı yok, hook yok.
 ## Katkı
 
 Katkı kuralları [CONTRIBUTING.md](CONTRIBUTING.md) dosyasında, güvenlik açığı bildirimi [SECURITY.md](SECURITY.md)
-dosyasında (ikisi de İngilizce).
+dosyasında, davranış kuralları [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) dosyasında (hepsi İngilizce).
 
 ## Lisans
 
