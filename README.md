@@ -2,7 +2,7 @@
 
 **English** | [Türkçe](README.tr.md)
 
-[![skills.sh](https://img.shields.io/badge/skills.sh-bymustfa%2Fappstore--review-000000)](https://skills.sh/bymustfa/appstore-review)
+[![skills.sh](https://skills.sh/b/bymustfa/appstore-review)](https://skills.sh/bymustfa/appstore-review)
 
 An agent skill that reviews an iOS app before you send it to Apple App Review. It scans the Xcode project for
 common rejection causes, checks every finding against the code so false alarms are dropped, and gives you a short
